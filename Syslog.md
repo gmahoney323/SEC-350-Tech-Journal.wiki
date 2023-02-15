@@ -5,6 +5,7 @@
 * Allow UDP and TCP traffic on port 514 on the logging system.
 
 `firewall-cmd --permanent --zone=public --add-port=514/tcp`
+
 `firewall-cmd --permanent --zone=public --add-port=514/udp`
 
 * Edit /etc/rsyslog.conf file to uncomment the parameters related to port 514
@@ -12,4 +13,5 @@
 * Restart rsyslog and send a test message to ensure it is working
 
 `sudo systemctl restart rsyslog`
+
 `logger -t test Test`
