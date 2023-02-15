@@ -12,4 +12,5 @@
 `sudo cat /var/log/syslog | grep whattimeisit`
 
 * A proper timestamp will look like this: 
+
 `2023-01-21T19:10:09.737696-05:00 rw01-hermione test: whattimeisit2`
