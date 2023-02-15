@@ -2,19 +2,20 @@
 * Features a configuration mode that allows the administrator to make changes to server properties. Configuration mode unlocks useful commands such as some of the ones below:
 
 `configure:
-
 Enter configuration mode. Enables the use of commands to change the config of the server.
 
 	commit:	
 
-Commit any changes you have made in configuration mode.
-	save:
+                Commit any changes you have made in configuration mode.
+	
+        save:
 
 		Finalize the commits made in configuration mode.
 
 	exit:
 
 		Leave configuration mode.
+
         show nat:
 
 	Show configured NAT details on your system.`
