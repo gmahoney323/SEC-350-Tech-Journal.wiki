@@ -1,5 +1,6 @@
 * VYOS - debian-based server operating system
 * Features a configuration mode that allows the administrator to make changes to server properties. Configuration mode unlocks useful commands such as some of the ones below:
+
 `configure:
 Enter configuration mode. Enables the use of commands to change the config of the server.
 	commit:	
@@ -12,6 +13,7 @@ show nat:
 	Show configured NAT details on your system.`
 
 * Setting hostname in configuration mode:
+
 `       configure
 	set system host-name fw1-grant
 	commit
@@ -19,6 +21,7 @@ show nat:
 	exit`
 
 * Setting descriptions for interfaces in configuration mode:
+
 `	configure
 	set interfaces ethernet eth0 description SEC350-WAN
 	commit
@@ -27,6 +30,7 @@ show nat:
 `
 
 * Create an NAT rule
+
 `	set nat source rule xy description "Your description here"
 	set nat source rule xy outbound-interface ethX
 	set nat source rule xy source address 172.16.50.0/29
@@ -36,6 +40,7 @@ show nat:
 	exit`
 
 * Configure DNS forwarding
+
 `	set service dns forwarding listen-address 172.16.50.2
 	set service dns forwarding allow-from 172.16.50.0/29
 	set service dns forwarding system
