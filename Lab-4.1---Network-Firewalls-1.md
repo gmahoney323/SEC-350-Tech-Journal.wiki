@@ -20,7 +20,11 @@
 
 `set firewall name [name] rule [n] [rule]`
 
-## Debugging firewall rulkes
+## Debugging firewall rules
+* Make sure the rules are assigned to the proper firewall
+* Important: Make sure the firewalls are assigned to the proper interfaces
+* Useful links:
+* https://docs.vyos.io/en/equuleus/configuration/firewall/index.html
 
 ## Exporting VYOS configurations
 * Run this command:
