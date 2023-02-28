@@ -6,6 +6,7 @@
 * Enable default drop and default logs
 
 `set firewall name [WAN/LAN/DMZ]-to-[WAN/LAN/DMZ] default-action drop`
+
 `set firewall name [WAN/LAN/DMZ]-to-[WAN/LAN/DMZ] enable-default-log`
 
 * Set zones for each firewall
