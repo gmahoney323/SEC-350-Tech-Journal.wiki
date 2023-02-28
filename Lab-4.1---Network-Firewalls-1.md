@@ -17,4 +17,5 @@
 * New rules can be created for each firewall
 * rule 1 is usually reserved for allowing established connections back out again
 * rules numbered in intervals of 10
+
 `set firewall name [name] rule [n] [rule]`
