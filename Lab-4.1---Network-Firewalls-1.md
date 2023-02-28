@@ -19,3 +19,14 @@
 * rules numbered in intervals of 10
 
 `set firewall name [name] rule [n] [rule]`
+
+## Debugging firewall rulkes
+
+## Exporting VYOS configurations
+* Run this command:
+
+`show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" > output.txt`
+
+* use scp to send the output.txt file to the desired system
+
+`scp output.txt user@127.0.0.1:home/user`
