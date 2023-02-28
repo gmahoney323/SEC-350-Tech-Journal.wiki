@@ -19,5 +19,5 @@
 # Drop-in File configuration
 
 * New config allows dynamic file naming
-* * Files will be named base on hostname, date, and process name.
-* * RemoteDevice ruleset uses dynamic template configuration called DynFile
+ * Files will be named base on hostname, date, and process name.
+ * RemoteDevice ruleset uses dynamic template configuration called DynFile
