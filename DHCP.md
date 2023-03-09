@@ -4,7 +4,8 @@ config is located at:
 `/etc/dhcp/dhcp.conf`
 
 example addition to the dhcp file:
-![](https://lh3.googleusercontent.com/keep-bbsk/AJ5RgYBTcECjmB4mNy6j_NgxnyI245tYYL4VNgcmxh1SFdvcIw7hctHZ-GstVI6UH8G8HRC3c0ExgjEn-mMZymXX8KC7hxbnal928OoEXuaoizZOPxs=s512)
+
+![unnamed](https://user-images.githubusercontent.com/61531185/223912069-eb877277-e329-4738-b852-ab9efdbe282e.png)
 
 start dhcp services:
 
