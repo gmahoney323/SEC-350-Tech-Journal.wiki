@@ -41,7 +41,7 @@ Endpoint = 10.0.17.115:51820`
 
 ## Creating the Firewall rules
 ### edge01
-`show firewall name VPN-TO-LAN
+```show firewall name VPN-TO-LAN
 
 default-action drop
 
@@ -64,4 +64,4 @@ rule 1 {
   }
 
 }
-`
+```
