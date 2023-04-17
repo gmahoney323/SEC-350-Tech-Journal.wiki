@@ -42,26 +42,15 @@ Endpoint = 10.0.17.115:51820`
 ## Creating the Firewall rules
 ### edge01
 ```show firewall name VPN-TO-LAN
-
 default-action drop
-
 enable-default-log
-
 rule 1 {
-
   action accept
-
   destination {
-
     address 172.16.200.11
-
   }
-
   source {
-
     address 10.0.99.100
-
   }
-
 }
 ```
