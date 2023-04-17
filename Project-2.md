@@ -51,12 +51,12 @@ rule 1 {
 
 # LAN-to-VPN
 ```show firewall name LAN-TO-VPN
-  default-action drop
-  enable-default-log
-  rule 1 {
+default-action drop
+enable-default-log
+rule 1 {
   action accept
   state {
-  established enable
+    established enable
   }
 }
 ```
