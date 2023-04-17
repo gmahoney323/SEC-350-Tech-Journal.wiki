@@ -34,7 +34,7 @@ Endpoint = 10.0.17.115:51820
 ```
 ## Creating the Firewall rules
 ### edge01
-# VPN-to-LAN
+### VPN-to-LAN
 ```
 default-action drop
 enable-default-log
@@ -49,7 +49,7 @@ rule 1 {
 }
 ```
 
-# LAN-to-VPN
+### LAN-to-VPN
 ```show firewall name LAN-TO-VPN
 default-action drop
 enable-default-log
@@ -58,5 +58,21 @@ rule 1 {
   state {
     established enable
   }
+}
+```
+
+### Zone-policy
+```from LAN {
+  firewall {
+    name LAN-TO-VPN
+  }
+}
+interface wg0
+
+```
+### LAN from VPN
+```
+firewall {
+  name VPN-TO-LAN
 }
 ```
