@@ -73,6 +73,19 @@ interface wg0
 ### LAN from VPN
 ```
 firewall {
-  name VPN-TO-LAN
+  name VPN-to-LAN
+}
+```
+
+## fw-mgmt
+```show firewall name LAN-TO-MGMT rule 30
+action accept
+destination {
+  address 172.16.200.11
+  port 3389
+}
+protocol tcp
+source {
+  address 10.0.99.100
 }
 ```
