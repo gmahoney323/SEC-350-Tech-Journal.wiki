@@ -88,3 +88,7 @@ source {
   address 10.0.99.100
 }
 ```
+
+# Final Steps
+* Ensure the interface is up on the firewall
+* Click activate on the configured tunnel in the windows wireguard client
