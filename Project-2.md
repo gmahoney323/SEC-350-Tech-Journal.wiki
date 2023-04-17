@@ -68,7 +68,6 @@ rule 1 {
   }
 }
 interface wg0
-
 ```
 ### LAN from VPN
 ```
