@@ -1,6 +1,6 @@
-##Wireguard Installation
+## Wireguard Installation
 
-###Linux installation (firewall edge01):
+### Linux installation (firewall edge01):
 
 `sudo apt install wireguard`
 
