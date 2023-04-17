@@ -23,22 +23,15 @@
 * Download and install the exe from the wireguard website
 * Open program, create a blank tunnel
 * Change the body of the tunnel to be the following:
-`[Interface]
-
+```[Interface]
 ListenPort = 51820
-
 PrivateKey = (private key here)
-
 Address = 10.0.99.100/32
-
 [Peer]
-
 PublicKey = (peer's public key here)
-
 AllowedIPs = 10.0.99.1/32, 172.16.200.0/28
-
-Endpoint = 10.0.17.115:51820`
-
+Endpoint = 10.0.17.115:51820
+```
 ## Creating the Firewall rules
 ### edge01
 ```show firewall name VPN-TO-LAN
