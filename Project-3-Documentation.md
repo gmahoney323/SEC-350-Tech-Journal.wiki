@@ -42,5 +42,5 @@ On the agent:
 * On the agent, download the EICAR test file from the [EICAR website](https://www.eicar.org/download-anti-malware-testfile/)
 * This is a file that is harmless but is intentionally flagged as a virus by VirusTotal.
 * Multiple alerts will be generated in Wazuh:
-* * Under the security tab, alerts for the downloading of a new unrecognized file and its deletion will be created by syscheck
-* * In the VirusTotal module tab, details on the malware downloaded will be logged
+ * Under the security tab, alerts for the downloading of a new unrecognized file and its deletion will be created by syscheck
+ * In the VirusTotal module tab, details on the malware downloaded will be logged
