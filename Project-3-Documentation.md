@@ -1,5 +1,5 @@
 ## Overview
-This is the documentation for Project 3 of SEC-350. For this project, I chose to look at the threat group DragonOK. DragonOK is a Chinese group that uses primarily email phishing to target Japanese businesses and install a variety of malware, from RATs to extracting sensitive information.
+This is the documentation for Project 3 of SEC-350. For this project, I chose to look at the threat group DragonOK. DragonOK is a Chinese group that uses primarily email phishing to target Japanese businesses and install a variety of malware, from RATs to extracting sensitive information via email attachments.
 
 ## VirusTotal
 My method of choice for stopping this type of attack is to scan files downloaded from email automatically using VirusTotal's API for Wazuh. Every time the user downloads a new file to their system via email, a syscheck is run on the downloads directory. The hash obtained from the scanned file is then sent to VirusTotal's database, where it is compared with their known malicious programs. For the purposes of this test I will be using the EICAR test file, which is an intentional false positive for use in testing antivirus software. There is no malicious code in the file itself.
